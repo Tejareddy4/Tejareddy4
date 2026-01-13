@@ -18,7 +18,7 @@
 - 🔭 I’m currently learning on Web Development(Java Spring Framework)
 - 🌱 I’m currently learning Java Spring framework, Databases(Mysql, PostgreSQL)
 - 👯 I’m looking to collaborate with open source enthusiasts
-- 🥅 2025 Goals: Learn Java Spring Framework, Databases, and strengthen DSA
+- 🥅 2026 Goals: Learn Java Spring Framework, Databases, and strengthen DSA
 
 <br>
 
