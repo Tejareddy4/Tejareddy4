@@ -4,6 +4,8 @@
 
 <h1>Hey there, Teja Swaroop Reddy this side!<img src="./assets/giphy.gif" width="35px" alt="GIF"></h1>
 
+<b>AI Engineer · Voice AI Agents · Multi-Agent Systems · Backend</b>
+
 </div>
 
 <br>
@@ -14,11 +16,20 @@
 
 ### 💫 About Me
 
-- 🎓 I'm a Student and Web Developer
-- 🔭 I’m currently learning on Web Development(Java Spring Framework)
-- 🌱 I’m currently learning Java Spring framework, Databases(Mysql, PostgreSQL)
-- 👯 I’m looking to collaborate with open source enthusiasts
-- 🥅 2026 Goals: Learn Java Spring Framework, Databases, and strengthen DSA
+- 🤖 I build production-grade AI systems: multi-agent orchestration, evaluation pipelines and LLM-powered products
+- 🏢 AI Engineer Intern at **Lattice Systems**, building an AI candidate screening and interviewing platform (voice-to-voice interviews, multimodal resume parsing, rubric scoring) and voice and WhatsApp agents for a clinical platform. Product details are under NDA
+- 🚚 Software Engineer (Contract) at **ShipGlobal**, building logistics tools and n8n automations
+- 🏆 Grand Finalist, **India Runs on Voice** hackathon (Scaler × Wispr Flow), Dec 2026
+- 💼 Open to **backend and AI engineer** roles: Hyderabad, Bengaluru, Pune, Chennai or remote
+
+<br>
+
+## 🚀 Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Cheppu**](https://github.com/Tejareddy4/Cheppu) | Voice-first civic services assistant. Call, speak in any of 11 Indian languages, and it writes the letter and sends it to the right office. Open source. [Live](https://cheppu.tejareddy.fun) · [Demo](https://youtu.be/dlDbZufvj4E) | FastAPI, LangGraph, Gemini Live, Sarvam, pgvector |
+| **Upili** | Multilingual voice and chat tourism guide for Udupi, with hybrid RAG and a real-time voice agent | FastAPI, pgvector, Gemini Live, LiveKit, Redis |
 
 <br>
 
@@ -39,8 +50,12 @@
 
 <div align="center">
 
+<b>AI & Agents:</b> LangGraph · RAG (pgvector, BM25, reranking) · Claude & Gemini APIs · Gemini Live · Sarvam · ElevenLabs · Twilio · LiveKit · WhatsApp Cloud API
+
+<br><br>
+
 <a href="#" target="_blank">
-<img src="https://skillicons.dev/icons?i=html,css,java,php,mysql,postman,spring,aws,vercel,netlify,firebase,git,linux&perline=11" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mongodb,redis,docker,aws,githubactions,git,linux,js,react,java,php&perline=14" />
 </a>
 
 </div>
@@ -55,7 +70,7 @@
 <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tejareddy4&theme=radical">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tejareddy4&theme=radical">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tejareddy4&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Tejareddy4&theme=radical&utcOffset=8">
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Tejareddy4&theme=radical&utcOffset=5.5">
 <img height="169em" src="https://github-readme-stats.vercel.app/api?username=Tejareddy4&theme=radical&hide_border=false&include_all_commits=false&count_private=false">
 <img height="169em" src="https://github-readme-streak-stats.herokuapp.com/?user=Tejareddy4&theme=radical">
 
